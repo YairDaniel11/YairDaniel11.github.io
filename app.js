@@ -13,7 +13,7 @@ function apply(){
    if(ok&&w.length&&t[0].toLowerCase().indexOf(w[0])<0)for(i=0;i<t[1].length&&!x;i++)if(t[1][i].toLowerCase().indexOf(w[0])>=0)x=t[1][i];
    h.textContent=x;h.className=x?'hit':'hit hide';
   });
-  s.className=m?'sec':'sec hide';n+=m;s.querySelector('.num').textContent=m});
+  s.className=m?'sec':'sec hide';each(s.querySelectorAll('.all,.ar'),function(b){b.style.visibility=m>4?'':'hidden'});n+=m;s.querySelector('.num').textContent=m});
  var o=d.getElementById('none');if(o)o.className=n?'none hide':'none';
 }
 if(q){q.oninput=q.onkeyup=apply}
